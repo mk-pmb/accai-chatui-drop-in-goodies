@@ -37,6 +37,9 @@ Known issues
 
 License
 -------
+
+Some files are tainted by AI-generated content. They are marked as such.
+
 <!--#echo json="package.json" key="license" -->
 ISC
 <!--/#echo -->
